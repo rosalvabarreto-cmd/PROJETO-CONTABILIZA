@@ -1,0 +1,11 @@
+{
+  "currency": "BRL",
+  "monthly_budget": "100.00",
+  "alert_fraction": "0.80",
+  "alert_amount": "80.00",
+  "scope": "project_global",
+  "timezone": "America/Campo_Grande",
+  "exchange_rate_source": "documented actual provider/card conversion or dated estimate",
+  "include_taxes_and_fees": true,
+  "paid_calls_enabled": false
+}
